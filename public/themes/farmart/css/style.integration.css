@@ -1,0 +1,9 @@
+.footer-socials-container ul li a {
+    background: none;
+}
+
+.site-info__item .site-info__image img {
+    height: 60px;
+    width: 60px;
+    max-width: none;
+}
